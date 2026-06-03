@@ -1,3 +1,5 @@
+![feeling-engine: ground any feeling in real evidence so a language model writes emotional creative that beats its own clichés. Feelings plotted in valence-arousal space, with coziness highlighted at its real coordinates.](assets/banner.png)
+
 # feeling-engine
 
 > Ground any feeling in real evidence (language corpora, cross-cultural lexicon, the film and art canon, affective science) so a language model writes emotional creative that beats its own clichés.
