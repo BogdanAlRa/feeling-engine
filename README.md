@@ -22,6 +22,20 @@ And the *kind* of correction it makes, the things a model gets wrong on its own:
 - **Freedom is high-*agency*, not the open road.** The lexicon places "freedom" at high dominance; the move is to show the threshold being crossed, not the open-road destination (which is the #2 ad cliché).
 - **"Sanctuary" scores +0.73 valence while "solitude" scores −0.58.** The same physical aloneness, opposite emotional sign. Sanctuary sits one millimeter from loneliness, and only *agency* (chosen, not imposed) separates them.
 
+## Watch it work
+
+One brief, run two ways: *"15-second tea ad. Make it feel cozy."*
+
+**The cold model** reaches for the median: a blanket, a roaring fire, pumpkin spice, soft piano. In an actual blind test the baseline drifted even further off, into stillness, "you don't have to be anywhere," and a cut to black. The judge's verdict: *not cozy, just calm.* That drift into calm is the single most common way this feeling gets missed.
+
+**With the coziness profile,** the engine pulls only the levers the data supports, and blocks the rest by name:
+- **It refuses the fire.** The corpus says the real anchors are a hot mug (tea appears 247 times) and "curl up" (190). The fireplace is a stock default the evidence doesn't back.
+- **Contrast engine:** cold, wet weather *outside* the glass (Icelandic *gluggaveður*, "window weather"), because the harsher the outside, the stronger the cozy.
+- **Hero shot:** two cold-reddened hands around a warm mug; a body folding into a window seat; rain beading on the glass; small caves of lamplight, never overhead.
+- **Blocked:** no safety/protection framing (that is a different feeling), no sepia nostalgia (stay present tense), no meditation void.
+
+Same brief. The blind judge scored the grounded version **35 to 28**, and **9 to 6** on coziness-fidelity specifically. The frames it reaches for aren't stock; they're Todd Hido's lit windows shot from a dark, wet street.
+
 ## What's inside
 
 - **`schema/`**: the 13-dimension **Feeling Profile**, each dimension bound to a real framework (appraisal theory, Russell's circumplex / PAD, Cowen-Keltner's 27 emotions, Frijda's action tendencies, Nummenmaa's bodily maps, Kövecses's emotion metaphors), plus the **generation** and **differentiation** protocols.
